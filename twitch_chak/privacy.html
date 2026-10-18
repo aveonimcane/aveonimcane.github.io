@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy - 트위치착 (Twitch Chak)</title>
+  <style>
+    :root {
+      --bg-color: #f8fafc;
+      --card-bg: #ffffff;
+      --text-main: #0f172a;
+      --text-muted: #475569;
+      --border-color: #e2e8f0;
+      --accent-color: #9146ff;
+      --code-bg: #f1f5f9;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg-color: #0e0e10;
+        --card-bg: #18181b;
+        --text-main: #efeff1;
+        --text-muted: #adadb8;
+        --border-color: #26262c;
+        --accent-color: #bf94ff;
+        --code-bg: #1f1f23;
+      }
+    }
+    body {
+      margin: 0;
+      padding: 40px 20px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      line-height: 1.7;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background-color: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 40px;
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    }
+    h1 {
+      font-size: 1.8rem;
+      margin-top: 0;
+      margin-bottom: 8px;
+      color: var(--text-main);
+    }
+    .updated-date {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-bottom: 28px;
+    }
+    h2 {
+      font-size: 1.25rem;
+      margin-top: 32px;
+      margin-bottom: 12px;
+      border-bottom: 1px solid var(--border-color);
+      padding-bottom: 8px;
+      color: var(--text-main);
+    }
+    p, li {
+      color: var(--text-muted);
+      font-size: 0.97rem;
+    }
+    ul {
+      padding-left: 20px;
+      margin-bottom: 20px;
+    }
+    li {
+      margin-bottom: 8px;
+    }
+    strong {
+      color: var(--text-main);
+    }
+    code {
+      background-color: var(--code-bg);
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-family: Consolas, Monaco, monospace;
+      font-size: 0.88em;
+      color: var(--accent-color);
+    }
+    a {
+      color: var(--accent-color);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 6px;
+      background-color: var(--code-bg);
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-bottom: 24px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <h1>Privacy Policy for 트위치착 (Twitch Chak)</h1>
+    <div class="updated-date">Last updated: October 18, 2026</div>
+    <div class="badge">Google Chrome Extension (Manifest V3)</div>
+
+    <p>
+      트위치착 (Twitch Chak) (&quot;the Extension&quot;) is committed to protecting user privacy. 
+      This Privacy Policy explains how information is handled within the Extension.
+    </p>
+
+    <h2>1. Information Collection and Use</h2>
+    <p>
+      트위치착 (Twitch Chak) does <strong>NOT</strong> collect, store, transmit, sell, or share any personal data, browsing history, or user information.
+    </p>
+    <ul>
+      <li><strong>No Remote Data Collection:</strong> The Extension does not connect to any analytics, tracking, advertising, or external data gathering servers.</li>
+      <li><strong>Local Execution:</strong> All redirect rules and proxy configuration mappings execute purely within your local browser environment.</li>
+      <li><strong>Local Configuration Storage:</strong> User preferences (such as proxy enabled state, custom proxy domain, and secret security key) are saved strictly inside your local browser profile using <code>chrome.storage.sync</code> solely to maintain extension functionality.</li>
+      <li><strong>Direct Media Download:</strong> Heavy video media chunks (.ts) are downloaded directly from the official Twitch CDN via your local network. The Extension does not relay video stream data through any third-party data collection intermediaries.</li>
+    </ul>
+
+    <h2>2. Permissions Justification</h2>
+    <p>The Extension requests the absolute minimum permissions required to perform its 1080p stream bypass features:</p>
+    <ul>
+      <li><code>storage</code>: Used solely to save and synchronize your extension settings (enable toggle, custom proxy host domain, and optional secret key) locally.</li>
+      <li><code>declarativeNetRequest</code>: Used to redirect Twitch stream master playlist requests (<code>usher.ttvnw.net</code>) to the designated micro-proxy server to obtain 1080p stream permissions without installing external P2P grid software.</li>
+      <li><code>Host permissions (https://*.twitch.tv/*, https://usher.ttvnw.net/*, https://twitch-proxyserver.jangsahaja.com/*, https://twitch-proxy.molrang.com/*)</code>: Required solely to intercept stream playlist requests on Twitch and communicate with the micro-proxy endpoint for 1080p stream authorization.</li>
+    </ul>
+
+    <h2>3. Changes to This Privacy Policy</h2>
+    <p>
+      If this Privacy Policy is updated, the revised version will be published directly on this page.
+    </p>
+
+    <h2>4. Contact Information</h2>
+    <p>
+      If you have any questions or inquiries regarding this Privacy Policy, please contact:
+    </p>
+    <p>
+      <strong>Developer Contact:</strong> <a href="mailto:aveonim.cane@gmail.com">aveonim.cane@gmail.com</a>
+    </p>
+  </main>
+</body>
+</html>
